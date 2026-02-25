@@ -1,0 +1,24 @@
+public enum AttributeType
+{
+    Unknown,
+    Melee,
+    Magic,
+    Mental,
+    Slash,
+    Blunt,
+    Pierce,
+    Fire,
+    Water,
+    Earth,
+    Wind,
+    Lightning,
+    Life,
+    Holy,
+    Corruption,
+    Confusion,
+    Madness,
+    Fear,
+    Stun,
+    Charm,
+    Break
+}

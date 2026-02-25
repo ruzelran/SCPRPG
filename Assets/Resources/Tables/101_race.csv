@@ -1,0 +1,16 @@
+,,,,,,,,,,,,,,,,,,,,111_traitGroup,,990_textGroup,990_textGroup
+,,,,,,,,,,,,,,,,,,,,,,,
+,,,,int,stirng,stirng,string,int,int,int,int,int,int,int,int,int,int,string[],int[],int,int,int,int
+설명,table,category,index,id,nameKey,descKey,type,STR,DEX,CON,SPI,INT,WIT,CHA,LUK,minRandomStat,maxRandomStat,bonusStatType,bonusStatValue,traitGroup,maxTrait,firstNameGroup,lastNameGroup
+제국인,6,0,1,6000001,6000001_NAME,6000001_DESC,Imperial,5,5,5,5,6,6,5,4,1,9,INTPer,1000,1,2,1,1
+군도인,6,0,2,6000002,6000002_NAME,6000002_DESC,Islander,5,7,5,6,4,4,5,5,1,9,DEXPer,1000,1,2,1,1
+초원인,6,0,3,6000003,6000003_NAME,6000003_DESC,Nomad,8,4,8,5,3,3,6,4,1,9,CONPer,1000,1,2,1,1
+하이엘프,6,1,1,6001001,6001001_NAME,6001001_DESC,HighElf,3,3,4,5,7,7,7,5,1,9,INTPer,1000,1,2,1,1
+우드엘프,6,1,2,6001002,6001002_NAME,6001002_DESC,WoodElf,4,8,5,5,4,4,6,5,1,9,DEXPer,1000,1,2,1,1
+다크엘프,6,1,3,6001003,6001003_NAME,6001003_DESC,DarkElf,3,5,5,6,5,5,8,4,1,9,CHAPer,1000,1,2,1,1
+아이언드워프,6,2,1,6002001,6002001_NAME,6002001_DESC,IronDwarf,7,6,6,4,4,5,5,4,1,9,STRPer,1000,1,2,1,1
+마운틴드워프,6,2,2,6002002,6002002_NAME,6002002_DESC,MountainDwarf,5,6,5,4,7,5,5,4,1,9,INTPer,1000,1,2,1,1
+언더드워프,6,2,3,6002003,6002003_NAME,6002003_DESC,UnderDwarf,4,6,5,4,5,8,5,4,1,9,WITPer,1000,1,2,1,1
+고블린,6,3,1,6003001,6003001_NAME,6003001_DESC,Goblin,2,7,6,4,5,7,5,5,1,9,DEXPer,1000,1,2,1,1
+오크,6,3,2,6003002,6003002_NAME,6003002_DESC,Orc,7,5,7,5,4,4,5,4,1,9,STRPer,1000,1,2,1,1
+미노타우르스,6,3,3,6003003,6003003_NAME,6003003_DESC,Minotaur,8,3,8,3,3,4,7,5,1,9,CONPer/STRPer,1000/1000,1,3,1,1
